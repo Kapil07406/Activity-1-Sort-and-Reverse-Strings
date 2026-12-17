@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sort and Reverse Strings</title>
+</head>
+
+<body>
+
+    <h1>Sort and Reverse Fruits</h1>
+
+    <button onclick="sortFruits()">Sort Fruits</button>
+
+    <button onclick="reverseFruits()">Reverse Fruits</button>
+
+    <p id="output"></p>
+
+    <script>
+
+        let fruits = ["Mango", "Apple", "Banana", "Orange", "Grapes"];
+
+        function display() {
+
+            document.getElementById("output").innerHTML =
+                fruits.join(", ");
+
+        }
+
+        function sortFruits() {
+
+            fruits.sort();
+            display();
+
+        }
+
+        function reverseFruits() {
+
+            fruits.reverse();
+            display();
+
+        }
+
+        display();
+
+    </script>
+
+</body>
+
+</html>
